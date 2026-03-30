@@ -1,11 +1,11 @@
-# [PROJECT NAME] — Project Context
+# Minerva Application Hub — Project Context
 
 ## Project Identity
 
-**Name**: [Your App Name]
-**Purpose**: [One sentence — what does this app do, and why does it matter to the people who use it?]
-**Audience**: [Who uses this? What do they already know, and what are they trying to do?]
-**Human context**: [What changes in how people think, learn, or act because this app exists?]
+**Name**: Minerva Application Hub
+**Purpose**: A student-friendly guide that helps prospective Minerva University applicants understand every part of the application and prepare strategically.
+**Audience**: Prospective applicants seeking deep guidance on accomplishments, challenges, and documentation.
+**Human context**: Empowers students with strategic thinking and reflection tools, making the high-stakes application process more transparent and manageable.
 
 **GitHub repo**: [username/repo-name]
 **Live URL**: [https://username.github.io/repo-name]

@@ -2,102 +2,55 @@
 
 ## Current State
 
-> **Keep this block short and current.** Update it at the end of every session.
-> This is the first thing Gemini reads — make it worth reading.
-
-**Status**: NOT STARTED
-**Active milestone**: M1 — [Milestone name]
-**Last session**: [YYYY-MM-DD]
+**Status**: BUILDING M1 — CORE HUB
+**Active milestone**: M1 — Core Hub Structure & Interactive Tools
+**Last session**: 2026-03-29
 
 **Next actions**:
-- [ ] [The first concrete thing to do next session]
-- [ ] [The second thing]
-- [ ] [The third thing, if known]
+- [ ] Implement Expandable Sections (Accomplishments, Challenges, Documentation)
+- [ ] Implement Mini feedback tool for accomplishments
+- [ ] Implement Smart Focus Tool logic (9 combinations)
 
 **Open questions**:
-- [Any unresolved technical or design decisions]
-- [Any user-facing questions that need answering before proceeding]
+- None at the moment.
 
 ---
 
 ## Milestones
 
-> Each milestone should represent a user-visible capability, not a technical task.
-> Write the acceptance criteria as things a real user could verify, not things only a developer would notice.
-
 ### M0 — Project Initialization
 
-- [ ] Clone template repository
-- [ ] Fill in GEMINI.md project identity section
+- [x] Clone template repository
+- [x] Fill in GEMINI.md project identity section
 - [ ] **Define AI Guardrails**: In `DECISIONS.md`, document how this project handles data privacy and human accountability.
-- [ ] Define milestones M1–M3 below
-- [ ] Push initial commit to GitHub
+- [x] Define milestones M1–M3 below
+- [x] Push initial commit to GitHub
 - [ ] Enable GitHub Pages in repository settings
 - [ ] Confirm live URL is accessible
 
-### M1 — [First Milestone Name]
+### M1 — Core Hub & Interactive Tools
 
-*[One sentence: what can a user do or experience once this milestone is complete?]*
-
-**Values checklist**:
-- [ ] **Learning**: Deepens understanding & invites participation
-- [ ] **Agency**: Supports human control, not AI dependence
-- [ ] **Privacy**: Zero-trust for sensitive data (PII, student records)
-- [ ] **Transparency**: AI use disclosed & human-reviewed
-
-**Acceptance criteria**:
-- [ ] [Criterion 1 — observable by a user]
-- [ ] [Criterion 2]
-- [ ] [Criterion 3]
-
-### M2 — [Second Milestone Name]
-
-*[Description]*
+The complete single-page hub with navigation, expandable cards, accomplishment feedback, and the Smart Focus Tool.
 
 **Values checklist**:
-- [ ] Learning
-- [ ] Agency
-- [ ] Privacy
-- [ ] Transparency
+- [ ] **Learning**: Encourages deep reflection on accomplishments and strategic planning.
+- [ ] **Agency**: Provides students with tools to evaluate their own work.
+- [ ] **Privacy**: Zero-trust for draft accomplishments (processed only in JS).
+- [ ] **Transparency**: AI-assisted disclosure included.
 
 **Acceptance criteria**:
-- [ ] [Criterion]
-
-### M3 — [Third Milestone Name]
-
-*[Description]*
-
-**Values checklist**:
-- [ ] Learning
-- [ ] Agency
-- [ ] Privacy
-- [ ] Transparency
-
-**Acceptance criteria**:
-- [ ] [Criterion]
-
-<!-- Add milestones as the project grows. Keep acceptance criteria user-observable. -->
+- [ ] Nav bar with links to all sections.
+- [ ] 3 Expandable Cards with smooth open/close.
+- [ ] Accomplishment feedback tool with personalized tips.
+- [ ] Smart Focus Tool with all 9 combinations of advice.
 
 ---
 
 ## Session Log
 
-> Append a brief entry after each session. Never edit past entries.
-> Format: what state you found, what you did, what state you left it in.
-> **Disclosure**: Use the [Minerva Disclosure Template](#disclosure-template) below for significant AI-assisted work.
+### 2026-03-29 — Initial Application Prep Checker
+- Initial implementation of the simple 5-question prep checker.
 
----
-
-### Disclosure Template
-
-*Copy and fill this for each session where significant AI was used (from Part 3.5 of Student Guardrails).*
-
-**AI Tool(s) Used**: [e.g., Gemini 1.5 Pro, March 2026]
-**Purpose**: [e.g., brainstorming, outlining, debugging, editing]
-**Modifications & Verification**: [What did you change? How did you verify the AI's accuracy?]
-**Learning Reflection**: [What value did this AI use add to your learning or work quality?]
-**Session Link/Context**: [Briefly describe the chat session or provide a link if possible]
-
----
-
-<!-- First entry goes here after your first working session. -->
+### 2026-03-29 — Pivot to Application Hub
+- Updated project scope to "Minerva Application Hub".
+- Planning more advanced interactive tools and deep guidance.

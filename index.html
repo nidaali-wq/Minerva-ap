@@ -3,22 +3,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[Your App Name] — Minerva University</title>
+    <title>Minerva Application Hub — Strategic Prep Guide</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
+    <nav class="main-nav">
+        <div class="container nav-content">
+            <div class="logo">Minerva Application Hub</div>
+            <ul class="nav-links">
+                <li><a href="#accomplishments">Accomplishments</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+                <li><a href="#documentation">Documentation</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
         <div class="container">
-            <h1>[Your App Name]</h1>
-            <p class="subtitle">[One-sentence purpose]</p>
+            <h1>Ace Every Part of Your Minerva Application</h1>
+            <p class="subtitle">Deep guidance on accomplishments, challenges, and documentation.</p>
+            <a href="#accomplishments" class="btn-primary">Explore the Application</a>
         </div>
     </header>
 
+    <!-- FEATURE 1: Countdown Timer -->
+    <section id="deadline-timer" class="countdown-banner">
+        <div class="container countdown-content">
+            <div id="countdown-setup">
+                <span>Set your application deadline: </span>
+                <input type="date" id="deadline-input">
+            </div>
+            <div id="countdown-display" style="display: none;">
+                <span class="countdown-label">Time Remaining: </span>
+                <span id="timer-values" class="timer-values">--d --h --m --s</span>
+                <button id="change-deadline" class="btn-text">Change Deadline</button>
+            </div>
+        </div>
+    </section>
+
     <main class="container">
-        <!-- Students will build their app here -->
-        <section id="app-placeholder">
-            <h2>Ready to start?</h2>
-            <p>Tell Gemini what your first milestone is, or ask: "What should we build first for [App Name]?"</p>
+        <!-- FEATURE 2: Application Checklist -->
+        <section id="checklist" class="expand-card">
+            <div class="card-header">
+                <h2>✅ My Application Checklist</h2>
+                <div class="header-progress">
+                    <span id="progress-text">0 of 12 complete</span>
+                    <span class="toggle-icon">+</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar" style="width: 0%;"></div>
+                </div>
+
+                <div class="checklist-grid">
+                    <div class="checklist-category">
+                        <h3>Accomplishments</h3>
+                        <label class="check-item"><input type="checkbox" data-id="acc-1"> I have identified all 6 accomplishments</label>
+                        <label class="check-item"><input type="checkbox" data-id="acc-2"> Each accomplishment has at least one number/statistic</label>
+                        <label class="check-item"><input type="checkbox" data-id="acc-3"> I have evidence for each accomplishment</label>
+                        <label class="check-item"><input type="checkbox" data-id="acc-4"> I can explain the impact clearly</label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h3>Challenges</h3>
+                        <label class="check-item"><input type="checkbox" data-id="cha-1"> I have an empty room with strong Wi-Fi</label>
+                        <label class="check-item"><input type="checkbox" data-id="cha-2"> I have set the date and time I am going to attempt each challenge</label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h3>Interview</h3>
+                        <label class="check-item"><input type="checkbox" data-id="int-1"> I can tell stories in under 90 seconds</label>
+                        <label class="check-item"><input type="checkbox" data-id="int-2"> I have prepared "Why Minerva?"</label>
+                    </div>
+
+                    <div class="checklist-category">
+                        <h3>General</h3>
+                        <label class="check-item"><input type="checkbox" data-id="gen-1"> I have given evidence for each claim I have made in the accomplishments section</label>
+                        <label class="check-item"><input type="checkbox" data-id="gen-2"> I have contacted my counselor to submit my docs</label>
+                        <label class="check-item"><input type="checkbox" data-id="gen-3"> I have all the necessary docs</label>
+                        <label class="check-item"><input type="checkbox" data-id="gen-4"> I have reviewed the curriculum</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Accomplishments -->
+        <section id="accomplishments" class="expand-card">
+            <div class="card-header">
+                <h2>6 Accomplishments</h2>
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="card-content">
+                <div class="explanation">
+                    <h3>What they are</h3>
+                    <p>Minerva looks for <strong>impact, leadership, initiative, and growth</strong>. These aren't just a list of hobbies; they are concrete examples of how you've changed your environment.</p>
+                </div>
+                
+                <div class="tips-grid">
+                    <div class="tip-box">
+                        <h4>Impact > Activity</h4>
+                        <p>Focus on what changed, not just what you did.</p>
+                    </div>
+                    <div class="tip-box">
+                        <h4>Quantify Results</h4>
+                        <p>Use numbers (e.g., $1000 raised, 50 people reached).</p>
+                    </div>
+                    <div class="tip-box">
+                        <h4>Show Your Role</h4>
+                        <p>Be clear about what <em>you</em> personally contributed.</p>
+                    </div>
+                    <div class="tip-box">
+                        <h4>Evidence First</h4>
+                        <p>Gather certificates, letters, or links to justify every claim.</p>
+                    </div>
+                </div>
+
+                <div class="mini-tool card ai-tool-card">
+                    <h3>AI Drafting Tool</h3>
+                    <p>Write one accomplishment draft below to get expert feedback from Claude AI.</p>
+                    <textarea id="accomplishment-draft" placeholder="I organized a fundraiser for the local library..."></textarea>
+                    <div class="ai-controls">
+                        <button id="get-feedback" class="btn-primary">Get AI Feedback</button>
+                        <div id="ai-spinner" class="spinner" style="display: none;"></div>
+                    </div>
+                    <div id="feedback-output" class="ai-feedback-box" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Challenges -->
+        <section id="challenges" class="expand-card">
+            <div class="card-header">
+                <h2>Challenges</h2>
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="card-content">
+                <div class="privacy-note">
+                    <p><strong>Crucial:</strong> Ensure you are in a separate room with total privacy and a strong, stable Wi-Fi connection.</p>
+                </div>
+                
+                <div class="tips-grid">
+                    <div class="tip-box">
+                        <h4>Don't be Generic</h4>
+                        <p>Avoid cliché answers. Show your unique reasoning.</p>
+                    </div>
+                    <div class="tip-box">
+                        <h4>Be Bold</h4>
+                        <p>Minerva values students who take intellectual risks.</p>
+                    </div>
+                    <div class="tip-box accent">
+                        <h4>Brainstorm Tip</h4>
+                        <p>"What is the most unexpected but logical answer to this prompt?"</p>
+                    </div>
+                </div>
+
+                <div class="sub-section">
+                    <h3>English / Writing Challenge</h3>
+                    <p>Clarity over complexity. Structure matters more than big words.</p>
+                    <ul class="bullet-list">
+                        <li>Focus on a clear, central argument.</li>
+                        <li>Proofread for logic, not just grammar.</li>
+                    </ul>
+                </div>
+
+                <div class="sub-section">
+                    <h3>Interview Challenge</h3>
+                    <p>A real conversation, not a performance. They want to see how you think in real-time.</p>
+                    <ul class="bullet-list">
+                        <li>Be specific, not general.</li>
+                        <li>Think out loud to show your process.</li>
+                        <li>Prepare your "Why Minerva?" with specifics.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Documentation -->
+        <section id="documentation" class="expand-card">
+            <div class="card-header">
+                <h2>Documentation</h2>
+                <span class="toggle-icon">+</span>
+            </div>
+            <div class="card-content">
+                <p>Don't let paperwork be the reason you miss a deadline. Precision is key.</p>
+                <div class="tips-grid">
+                    <div class="tip-box">
+                        <h4>Prepare in Advance</h4>
+                        <p>Transcripts and ID often take time to retrieve.</p>
+                    </div>
+                    <div class="tip-box">
+                        <h4>Correct Info</h4>
+                        <p>Double-check every date and spelling before submitting.</p>
+                    </div>
+                    <div class="tip-box">
+                        <h4>Contact Counselor</h4>
+                        <p>Ask your school counselor for transcripts early.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Smart Focus Tool -->
+        <section id="focus-tool" class="focus-section">
+            <div class="container">
+                <h2 class="gold-text">Where Should I Focus?</h2>
+                <div id="tool-step-1" class="tool-step">
+                    <h3>Step 1: Which part feels weakest?</h3>
+                    <div class="option-grid">
+                        <button class="tool-opt" data-area="accomplishments">Accomplishments</button>
+                        <button class="tool-opt" data-area="writing">Writing Challenge</button>
+                        <button class="tool-opt" data-area="interview">Interview</button>
+                        <button class="tool-opt" data-area="documentation">Documentation</button>
+                        <button class="tool-opt" data-area="strategy">Overall Strategy</button>
+                    </div>
+                </div>
+
+                <div id="tool-step-2" class="tool-step" style="display: none;">
+                    <h3>Step 2: How much time before your deadline?</h3>
+                    <div class="option-grid">
+                        <button class="tool-opt" data-time="under2">Under 2 weeks</button>
+                        <button class="tool-opt" data-time="2to6">2–6 weeks</button>
+                        <button class="tool-opt" data-time="over6">6+ weeks</button>
+                    </div>
+                </div>
+
+                <div id="tool-result" class="tool-result-area" style="display: none;">
+                    <h3 id="result-title">Your Priority Plan</h3>
+                    <p id="result-advice"></p>
+                    <ul id="result-steps" class="bullet-list"></ul>
+                    <button id="reset-tool" class="btn-secondary">Start Over</button>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -27,10 +243,9 @@
             <div class="copyright">
                 &copy; 2026 Minerva University Student Project
             </div>
-            <!-- MANDATORY AI DISCLOSURE (per Minerva Guardrails) -->
             <div class="ai-disclosure">
                 <span class="badge">AI-Assisted</span>
-                Developed with Gemini CLI & Minerva AI Framework
+                Developed with Gemini CLI
             </div>
         </div>
     </footer>
